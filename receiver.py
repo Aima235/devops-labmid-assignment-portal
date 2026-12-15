@@ -34,4 +34,4 @@ def report():
     return jsonify(saved=True, path=str(DESTINATION)), 200
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=int(os.environ.get("RECEIVER_PORT", 8765)), debug=False)
+    app.run(host="0.0.0.0", port=int(os.environ.get("RECEIVER_PORT", 5001)), debug=False)

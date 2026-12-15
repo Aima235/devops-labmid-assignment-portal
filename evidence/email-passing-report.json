@@ -1,0 +1,47 @@
+{
+  "repository": "Aima235/devops-labmid-assignment-portal",
+  "branch": "main",
+  "commit_sha": "6aed441de22d497f9d67f9f3b3828fda5090140b",
+  "pipeline_run_id": "41839595748",
+  "pipeline_run_attempt": "1",
+  "execution_timestamp": "2026-11-04T13:36:41.289453+00:00",
+  "tests": [
+    {
+      "name": "tests.test_portal.test_valid_submission_is_saved_and_displayed",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "tests.test_portal.test_missing_registration_number_is_rejected",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "tests.test_portal.test_invalid_url_is_rejected_and_not_saved",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "tests.test_portal.test_other_required_fields_are_rejected[student_name]",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "tests.test_portal.test_other_required_fields_are_rejected[assignment_title]",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "tests.test_portal.test_other_required_fields_are_rejected[submission_url]",
+      "result": "passed",
+      "failure_message": null
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "overall_status": "passed"
+  }
+}
