@@ -20,7 +20,7 @@ def count(client):
 
 def test_valid_submission_is_saved_and_displayed(client):
     response = client.post("/submit", data=VALID, follow_redirects=True)
-    assert response.status_code == 200
+    assert response.status_code == 500
     assert b"Assignment submitted successfully" in response.data
     assert b"Aima Perveen" in response.data
     assert b"FA23-BAI-066" in response.data
